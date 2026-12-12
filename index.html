@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenzia di viaggi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"> <img src="./images/logo.png" alt="logo agenzia WanderLust" alt="Logo" width="60"
+          height="60" class="d-inline-block align-text-top">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#offerte-della-settimana">Offerte della settimana</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#welcome-summer">Welcome-summer</a>
+          </li>
+          <li class="nav-item d-none d-md-block">
+            <a class="nav-link" href="#offerta-giorno">Offerta del giorno</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#recensioni">Dicono di noi</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contatti</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="container-fluid text-white py-5 text-center shadow-sm hero mb-4">
+
+
+
+    <h1 class="mb-2">
+      WANDERLUST
+    </h1>
+
+
+    <p class="fs-3 fw-light text-white-50 mb-4">
+      Il mondo a portata di Click.
+    </p>
+
+
+    <a href="#destinazioni" class="btn btn-warning btn-lg px-4 py-2 fw-semibold rounded-pill shadow-sm">
+      Esplora le mete
+    </a>
+
+  </header>
+
+  <main>
+    <!-- sezione offerte della settimana -->
+<section id="offerte-della-settimana" class="container mb-4">
+  <h3 class="text-warning mb-4">Offerte della settimana</h3>
+  <div class="row g-6">
+
+    <div class="col-6 col-md-4 col-lg-3 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <div class="h-30">
+          <img src="./images/Giappone.png" class="card-img-top" alt="Giappone">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Giappone</h5>
+          <p class="card-text">Tra Tokio e Kioto e molto altro ancora..</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Molto richiesto</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <div>
+          <img src="./images/Londra.png" class="card-img-top object-fit-cover w-100" alt="Londra">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Londra</h5>
+          <p class="card-text">Scopri Londra come un vero locals</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Ne restano soltanto due</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <img src="./images/Ibiza.jpg" class="card-img-top" alt="Ibiza">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Ibiza</h5>
+          <p class="card-text">Voglia di ballare fino a tarda notte? </p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Di solito non disponibile</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <img src="./images/Parigi.jpg" class="card-img-top" alt="Parigi">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Parigi</h5>
+          <p class="card-text">Fuga d' amore nella città più romantica?</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Il più amato!</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- sezione Welcome Summer -->
+<section id="welcome-summer" class="container mb-4">
+  <h3 class="text-warning mb-4">Welcome Summer</h3>
+  <div class="row fs-welcome-summer">
+
+    <div class="col-6 col-md-4 col-lg-2 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <div>
+          <img src="./images/Giappone.png" class="card-img-top-2" alt="Giappone">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Giappone</h5>
+          <p class="card-text">Tra Tokio e Kioto e molto altro ancora..</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Molto richiesto</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 fs-welcome-summer mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <div>
+          <img src="./images/Londra.png" class="card-img-top-2 object-fit-cover w-100" alt="Londra">
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Londra</h5>
+          <p class="card-text">Scopri Londra come un vero locals</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Ne restano soltanto due</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 fs-welcome-summer mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <img src="./images/Ibiza.jpg" class="card-img-top-2" alt="Ibiza">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Ibiza</h5>
+          <p class="card-text">Voglia di ballare fino a tarda notte? </p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Di solito non disponibile</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 fs-welcome-summer mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <img src="./images/Parigi.jpg" class="card-img-top-2" alt="Parigi">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Parigi</h5>
+          <p class="card-text">Fuga d' amore nella città più romantica?</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Il più amato!</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 fs-welcome-summer mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <img src="./images/Parigi.jpg" class="card-img-top-2" alt="Parigi">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Parigi</h5>
+          <p class="card-text">Fuga d' amore nella città più romantica?</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Il più amato!</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 fs-welcome-summer mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-2 mb-2">
+      <div class="card h-100 rounded-5 overflow-hidden shadow-lg">
+        <img src="./images/Parigi.jpg" class="card-img-top-2" alt="Parigi">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Parigi</h5>
+          <p class="card-text">Fuga d' amore nella città più romantica?</p>
+          <p class="badge text-bg-danger align-self-start mt-auto">Il più amato!</p>
+          <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100 fs-welcome-summer mt-2">Prenota Ora!</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!--Offera del giorno-->
+<section id="offerta-giorno" class="container mb-4 d-none d-md-block">
+      <h3 Class="text-warning mb-4">Offerta del Giorno</h3>
+<div class="card mb-3" >
+  <div class="row g-0">
+    <div class="col-md-8">
+      <img src="./images/Malta.jpg" class="card-img-top-3" alt="Malta">
+    </div>
+    <div class="col-md-4">
+      <div class="card-body">
+        <h4 class="card-title">Malta</h4>
+        <p class="card-text">Malta è un piccolo arcipelago nel cuore del Mediterraneo, a sud della Sicilia, composto principalmente dalle isole di Malta, Gozo e Comino. Offre un mix intenso di mare cristallino, pietra calcarea chiara, siti archeologici millenari e influenze culturali che mescolano radici mediterranee, arabe e britanniche</p>
+        <a href="#" class="btn btn-warning rounded-pill shadow-sm w-100">Prenota Ora!</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!--sezione recensioni -->
+
+    <section id="recensioni" class="container my-5">
+  <h3 class="mb-4">Cosa dicono i nostri viaggiatori</h3>
+  <div class="row g-3">
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 rounded-4 shadow-sm">
+        <div class="card-body d-flex flex-column">
+          <div class="text-warning mb-2">★★★★★</div>
+          <figure>
+            <blockquote class="blockquote fs-6">
+              <p>"Organizzazione impeccabile tra Tokyo e Kyoto, tutto curato nei minimi dettagli."</p>
+            </blockquote>
+            <figcaption class="blockquote-footer mt-auto mb-0">
+              Giulia R. · <cite>Giappone</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 rounded-4 shadow-sm">
+        <div class="card-body d-flex flex-column">
+          <div class="text-warning mb-2">★★★★☆</div>
+          <figure>
+            <blockquote class="blockquote fs-6">
+              <p>"Weekend a Londra perfetto, hotel centrale e ottimi consigli per i locali."</p>
+            </blockquote>
+            <figcaption class="blockquote-footer mt-auto mb-0">
+              Marco B. · <cite>Londra</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="card h-100 rounded-4 shadow-sm">
+        <div class="card-body d-flex flex-column">
+          <div class="text-warning mb-2">★★★★★</div>
+          <figure>
+            <blockquote class="blockquote fs-6">
+              <p>"Esperienza indimenticabile a Parigi, prenotazione last minute super semplice."</p>
+            </blockquote>
+            <figcaption class="blockquote-footer mt-auto mb-0">
+              Elena T. · <cite>Parigi</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  </main>
+
+<footer id="contact" class="container-fluid text-white text-center py-5 mt-5 hero">
+  <div class="container">
+    <h5 class="fw-bold text-uppercase letter-spacing-1 mb-2">Agenzia Viaggi WanderLust</h5>
+    <p class="text-white-50 small mb-1">Via Roma, 5 · 00100 Roma (RM)</p>
+    <p class="text-white-50 small mb-4">Tel. +39 06 1234567 · info@wanderlustviaggi.it</p>
+
+    <button type="button" class="btn btn-warning rounded-pill px-4 py-2 fw-semibold shadow-sm mb-4">
+      Contattaci!
+    </button>
+
+    <hr class="border-light opacity-25 my-3">
+    <p class="text-white-50 small mb-0">© 2026 Agenzia Viaggi WanderLust · Tutti i diritti riservati</p>
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+
+
+</body>
+
+</html>

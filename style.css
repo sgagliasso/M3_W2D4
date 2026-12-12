@@ -1,0 +1,25 @@
+.hero{
+    background: linear-gradient(135deg, #0d2b4e 0%, #0077b6 100%);
+}
+
+.card-img-top {
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-img-top-2 {
+  height: 120px;
+  object-fit: cover;
+}
+
+.card-img-top-3 {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+
+.fs-welcome-summer {
+  font-size: 0.7rem;
+}
+
